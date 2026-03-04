@@ -168,7 +168,7 @@
                                             </button>
                                         </form>
                                     @endif
-                                    <a href="{{ route('invoices.send-whatsapp-pdf', $invoice) }}" class="btn btn-sm btn-outline-success" title="Kirim WhatsApp + PDF" target="_blank">
+                                    <a href="{{ route('invoices.pdf', $invoice) }}" class="btn btn-sm btn-outline-success" title="Unduh PDF" target="_blank">
                                         <i class="bi bi-file-earmark-pdf"></i>
                                     </a>
                                     <a href="{{ route('invoices.send-whatsapp', $invoice) }}" class="btn btn-sm btn-outline-success" title="Kirim WhatsApp" target="_blank">
